@@ -1,0 +1,43 @@
+miaomiao-dnd5e-2014-content — third-party notices
+
+Game icons
+----------
+Source module: Game-Icons.net collection
+Source release: pinned game-icons snapshot
+Release artifact SHA-256: 5e93b562683c19504dbbbbe36c34c2875e6860d1c359c26e71f3090de0047e9d
+index.json SHA-256: e3603c81778f946a84f3ab8e0f81005d809ea82d74bb46bed9344eb477ca5fa4
+index.json scope: 4239 icons
+License: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+License URL: https://creativecommons.org/licenses/by/3.0/
+
+Collection attribution: Icons by andymeneely, aussiesim, carl-olsen, caro-asercion, cathelineau, catsu, darkzaitzev, delapouite, faithtoken, felbrigg, generalace135, heavenly-dog, john-colburn, lorc, lucasms, sbed, seregacthtuf, skoll, willdabeast, zajkonur, zeromancer at game-icons.net, licensed CC BY 3.0.
+
+Modifications: none to the SVG bytes. The files are copied byte-for-byte from the
+pinned release and referenced from the module's document icon fields. The module
+does not recolor, crop, re-encode, or otherwise alter them.
+Included files: 812 (see ATTRIBUTIONS.md and content-manifest.json for included assets and SHA-256 values).
+
+Excluded sources: game-icons/badges and game-icons/various-artists are not selected
+because those directory names are not verifiable author identities.
+
+No endorsement by game-icons.net or the individual authors is implied.
+
+Chinese rules text and names — 5e不全书
+--------------------------------------
+Source: DND 5e 不全书 (DND5eChm / 5echm_web), release v20260806
+Source URL: https://github.com/DND5eChm/5echm_web
+Also uses the search index: https://github.com/DND5eChm/5echmweb_search
+License: GNU General Public License, version 3 (GPL-3.0)
+License URL: https://www.gnu.org/licenses/gpl-3.0.html
+Used in: mm-monsters (monster names, lore and feature text) and
+         dmg-equipment (item names and descriptions)
+
+Modifications: HTML pages were parsed, whitespace normalized, stat-block
+and item blocks were extracted, and the text was converted to Foundry VTT
+HTML. Some entries were merged or trimmed to match the 2014 rules data;
+the result is not a verbatim reproduction of the source pages.
+
+This project does not claim the collection as a whole is freely
+redistributable. The GPL-3.0 text applies to the derived Chinese text;
+it does not relicense the project's original code or other third-party
+content.
