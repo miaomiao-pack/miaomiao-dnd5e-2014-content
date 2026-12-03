@@ -1,13 +1,12 @@
-# Auto 2014 game-icons attribution
+# Game-Icons.net and summon token attribution
 
-This directory contains the subset of the `Game-Icons.net collection` icon library actually
-referenced by the 2014 content packs (including the M2 monster and equipment packs).
+This file covers the Game-Icons.net icon subset used by the 2014 content packs
+(including the M2 monster and equipment packs) and the summon token images shipped
+under `assets/summons/`.
 
-- Source release: `pinned game-icons snapshot`
-- Release artifact SHA-256: `5e93b562683c19504dbbbbe36c34c2875e6860d1c359c26e71f3090de0047e9d`
-- index.json SHA-256: `e3603c81778f946a84f3ab8e0f81005d809ea82d74bb46bed9344eb477ca5fa4` (4239 icons)
+- Source: [Game-Icons.net](https://game-icons.net/)
 - License: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
-- SVG bytes are copied unchanged from the pinned release.
+- SVG bytes are copied unchanged from Game-Icons.net.
 
 ## Contributors
 
@@ -37,3 +36,60 @@ Collection attribution: Icons by andymeneely, aussiesim, carl-olsen, caro-aserci
 
 `game-icons/badges` and `game-icons/various-artists` are not selected because those
 directory names are not verifiable author identities.
+
+## Summon tokens
+
+`assets/summons/` ships 22 token images referenced by summon actors: 11 derived from
+Game-Icons.net icons and 11 from Devin Night's free token sets. All 22 files are kept as
+reviewed; no replacement images were generated.
+
+### Game-Icons-derived summon tokens
+
+Each token below is derived from the named Game-Icons.net SVG under CC BY 3.0. The
+source SVG is unchanged; the WebP conversion either adds a `#20242c` dark disc or
+renders a white silhouette, as noted.
+
+- `air-elemental.webp` — "tornado" by Lorc — CC BY 3.0 — https://game-icons.net/1x1/lorc/tornado.html — SVG plus dark disc; 256x256 transparent WebP.
+- `deva.webp` — "angel-outfit" by Lorc — CC BY 3.0 — https://game-icons.net/1x1/lorc/angel-outfit.html — white-silhouette token rendered from the SVG; no recolor or crop.
+- `flaming-sphere.webp` — "flame" by Carl Olsen — CC BY 3.0 — https://game-icons.net/1x1/carl-olsen/flame.html — SVG plus dark disc; 256x256 transparent WebP.
+- `mud-mephit.webp` — "dripping-goo" by Lorc — CC BY 3.0 — https://game-icons.net/1x1/lorc/dripping-goo.html — white-silhouette token rendered from the SVG; no recolor or crop.
+- `spiritual-weapon-greataxe.webp` — "battle-axe" by Lorc — CC BY 3.0 — https://game-icons.net/1x1/lorc/battle-axe.html — SVG plus dark disc; 256x256 transparent WebP.
+- `spiritual-weapon-greatsword.webp` — "two-handed-sword" by Delapouite — CC BY 3.0 — https://game-icons.net/1x1/delapouite/two-handed-sword.html — SVG plus dark disc; 256x256 transparent WebP.
+- `spiritual-weapon-halberd.webp` — "halberd" by Lorc — CC BY 3.0 — https://game-icons.net/1x1/lorc/halberd.html — SVG plus dark disc; 256x256 transparent WebP.
+- `spiritual-weapon-maul.webp` — "warhammer" by Delapouite — CC BY 3.0 — https://game-icons.net/1x1/delapouite/warhammer.html — SVG plus dark disc; 256x256 transparent WebP.
+- `spiritual-weapon-spear.webp` — "barbed-spear" by Lorc — CC BY 3.0 — https://game-icons.net/1x1/lorc/barbed-spear.html — SVG plus dark disc; 256x256 transparent WebP.
+- `spiritual-weapon-trident.webp` — "trident" by Lorc — CC BY 3.0 — https://game-icons.net/1x1/lorc/trident.html — SVG plus dark disc; 256x256 transparent WebP.
+- `wood-woad.webp` — "tree-face" by Cathelineau — CC BY 3.0 — https://game-icons.net/1x1/cathelineau/tree-face.html — white-silhouette token rendered from the SVG; no recolor or crop.
+
+### Devin Night summon tokens
+
+The following 11 files are byte-identical 512x512 WebP copies from Devin Night's free
+token sets, with no recolor, crop, or other modification.
+
+- Author: Devin Night
+- Source: https://immortalnights.com/tokensite/
+- Free-token usage terms: https://filedn.com/lV1TH8uSVwALfJxGuEcQJX0/TokenUsage.html
+- Required credit: "Token by Devin Night, immortalnights.com/tokensite."
+
+- `dryad.webp` — free token `ks/TP040_NoLegedFiends_KS/dryad`
+- `azer.webp` — free token `ks/TP041_TwoLegedFiends_KS/azer_male`
+- `cambion.webp` — free token `character/TP047_HC3/DemonKin_Male_Fighter_demon_horns_longsword_shortsword`
+- `djinni.webp` — free token `ks/TP037_Summonedhelpers_KS/genie_djinni`
+- `earth-elemental.webp` — free token `ks/TP040_NoLegedFiends_KS/elemental_earth_elemental`
+- `fire-elemental.webp` — free token `ks/TP040_NoLegedFiends_KS/elemental_fire_elemental`
+- `ghoul.webp` — free token `ks/TP038_Undead2_KS/ghoul_lacedon`
+- `ice-mephit.webp` — free token `ks/TP039_WingedFiends_KS/mephit_ice`
+- `skeleton.webp` — free token `fantasy/TP026_Undead_1/DN_0004_skeleton3`
+- `water-elemental.webp` — free token `ks/TP040_NoLegedFiends_KS/elemental_water_elemental`
+- `zombie.webp` — free token `ks/TP038_Undead2_KS/zombie`
+
+The free-token terms allow use in adventures with the required credit. Product use,
+commercial or non-commercial, requires contacting the author and permission; tokens may
+not be distributed as a standalone token pack or make up the majority of a product.
+Only tokens from the free-token sets listed above are used; they are bundled with the
+content collection, not as a standalone token pack. Product-use permission for
+this release was obtained separately; the public terms page alone does not independently
+verify that permission.
+
+No endorsement by Game-Icons.net, Devin Night, immortalnights.com, or the individual
+authors is implied.
